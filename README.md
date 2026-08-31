@@ -131,7 +131,7 @@ Future<dynamic> findActiveVariant(
 
 ### Custom Function: `getDisplayImages`
 
-* **Return Type:** `List<String>` (Choose ImagePath insted of sting in type)
+* **Return Type:** `List<String>` (Choose ImagePath insted of string in type)
 * **Arguments:**
 * `allImages` (`List<String>`, Nullable)
 * `selectedImageUrl` (`String`, Nullable)
